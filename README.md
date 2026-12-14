@@ -78,8 +78,17 @@ Verified projects will be published with source code, screenshots, and learning 
 ## CV
 
 - [View CV](https://jawadahmadtemore.github.io/Jawadahmadtemore/resume.html)
-- [Download CV](https://jawadahmadtemore.github.io/Jawadahmadtemore/assets/Jawad-Ahmad-CV.md)
+- [Download CV](https://jawadahmadtemore.github.io/Jawadahmadtemore/assets/cv/Jawad-Ahmad-CV-en.md)
 - [Editable CV source](resume/Jawad-Ahmad-CV.md)
+
+## Portfolio Languages
+
+[English](https://jawadahmadtemore.github.io/Jawadahmadtemore/en/) •
+[پښتو](https://jawadahmadtemore.github.io/Jawadahmadtemore/ps/) •
+[العربية](https://jawadahmadtemore.github.io/Jawadahmadtemore/ar/) •
+[Deutsch](https://jawadahmadtemore.github.io/Jawadahmadtemore/de/) •
+[Français](https://jawadahmadtemore.github.io/Jawadahmadtemore/fr/) •
+[فارسی](https://jawadahmadtemore.github.io/Jawadahmadtemore/fa/)
 
 ## Connect
 

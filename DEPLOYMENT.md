@@ -27,3 +27,10 @@ GitHub Pages was enabled for this repository on 2026-12-14 (main branch, /docs f
 5. Update the canonical and Open Graph URLs in `docs/index.html` to the custom domain.
 
 Do not add a `CNAME` file until the real domain is ready and verified.
+
+## Multilingual site (v5)
+
+- Six static language versions live under `docs/en/`, `docs/ps/`, `docs/ar/`, `docs/de/`, `docs/fr/` and `docs/fa/`, each with `index.html` and `resume.html`.
+- `docs/index.html` detects the saved/browser language and redirects; English is the fallback.
+- To regenerate after editing translations: `python3 tools/build_multilingual.py`
+- Pashto, Arabic and Persian pages use `dir="rtl"`; English, German and French use `dir="ltr"`.

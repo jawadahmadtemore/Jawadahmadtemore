@@ -1,5 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://jawadahmadtemore.github.io/Jawadahmadtemore/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://jawadahmadtemore.github.io/Jawadahmadtemore/resume.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jawadahmadtemore.github.io/Jawadahmadtemore/en/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://jawadahmadtemore.github.io/Jawadahmadtemore/en/resume.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jawadahmadtemore.github.io/Jawadahmadtemore/ps/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jawadahmadtemore.github.io/Jawadahmadtemore/ps/resume.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jawadahmadtemore.github.io/Jawadahmadtemore/ar/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jawadahmadtemore.github.io/Jawadahmadtemore/ar/resume.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jawadahmadtemore.github.io/Jawadahmadtemore/de/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jawadahmadtemore.github.io/Jawadahmadtemore/de/resume.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jawadahmadtemore.github.io/Jawadahmadtemore/fr/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jawadahmadtemore.github.io/Jawadahmadtemore/fr/resume.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jawadahmadtemore.github.io/Jawadahmadtemore/fa/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://jawadahmadtemore.github.io/Jawadahmadtemore/fa/resume.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

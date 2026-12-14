@@ -71,3 +71,23 @@
     sections.forEach(function (section) { spy.observe(section); });
   }
 })();
+
+(function () {
+  "use strict";
+  document.querySelectorAll(".lang-select").forEach(function (select) {
+    select.addEventListener("change", function () {
+      var lang = select.value;
+      try { localStorage.setItem("portfolio-lang", lang); } catch (err) {}
+      var page = select.getAttribute("data-page") || "";
+      window.location.href = "../" + lang + "/" + page + window.location.hash;
+    });
+  });
+  var toggle = document.querySelector(".nav-toggle");
+  if (toggle) {
+    var syncLabel = function () {
+      var open = toggle.getAttribute("aria-expanded") === "true";
+      toggle.setAttribute("aria-label", open ? toggle.dataset.closeLabel : toggle.dataset.openLabel);
+    };
+    toggle.addEventListener("click", function () { setTimeout(syncLabel, 0); });
+  }
+})();

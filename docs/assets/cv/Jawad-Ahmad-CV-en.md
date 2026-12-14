@@ -4,9 +4,8 @@
 
 - GitHub: https://github.com/jawadahmadtemore
 - Telegram: https://t.me/jawadahmadansar
-- Email: [Add public email]
-- LinkedIn: [Add LinkedIn URL]
-- Location: [Add location]
+- Portfolio: https://jawadahmadtemore.github.io/Jawadahmadtemore/en/
+- [Add public email] • [Add LinkedIn URL] • [Add location]
 
 ## Professional Summary
 
@@ -21,10 +20,10 @@ Cybersecurity student building a foundation in Linux, Python, computer networkin
 - Git & GitHub
 
 ### Currently learning
-- Security fundamentals
-- Networking fundamentals
-- Ethical security
-- Defensive security
+- Security Fundamentals
+- Networking Fundamentals
+- Ethical Security
+- Defensive Security
 
 ## Learning Roadmap
 
@@ -38,7 +37,7 @@ Cybersecurity student building a foundation in Linux, Python, computer networkin
 
 ## Projects
 
-[Add verified project title, description, technologies, GitHub link, screenshots, and learning outcomes.]
+[Add verified project title, description, technologies, GitHub link, and learning outcomes.]
 
 ## Education
 
@@ -50,5 +49,4 @@ No verified certifications yet.
 
 ## Languages
 
-- English
-- Pashto
+- English • Pashto
