@@ -188,6 +188,9 @@ Hi! I'm **jawadahmadtemore**, a cybersecurity learner and technology enthusiast 
 <a href="https://github.com/jawadahmadtemore">
   <img src="https://img.shields.io/badge/GitHub-jawadahmadtemore-080B12?style=for-the-badge&logo=github&logoColor=39FF14" alt="Visit jawadahmadtemore on GitHub" />
 </a>
+<a href="https://t.me/jawadahmadansar">
+  <img src="https://img.shields.io/badge/Telegram-%40jawadahmadansar-080B12?style=for-the-badge&logo=telegram&logoColor=00E5FF" alt="Message jawadahmadansar on Telegram" />
+</a>
 
 </div>
 
@@ -196,7 +199,6 @@ Hi! I'm **jawadahmadtemore**, a cybersecurity learner and technology enthusiast 
   - Email
   - LinkedIn
   - X / Twitter
-  - Telegram
   - Personal website
   Do not add private contact details unless you want them visible to everyone.
 -->
