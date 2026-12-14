@@ -5,7 +5,6 @@
 - GitHub: https://github.com/jawadahmadtemore
 - Telegram: https://t.me/jawadahmadansar
 - Portfolio: https://jawadahmadtemore.github.io/Jawadahmadtemore/fr/
-- [Ajouter l’e-mail public] • [Ajouter l’URL LinkedIn] • [Ajouter le lieu]
 
 ## Résumé professionnel
 
@@ -37,15 +36,15 @@
 
 ## Projets
 
-[Ajouter le titre, la description, les technologies, le lien GitHub et les résultats d’apprentissage d’un projet vérifié.]
+Les projets terminés et documentés seront publiés ici avec le code source et les résultats d’apprentissage.
 
 ## Éducation
 
-[Ajouter l’établissement, le programme et les dates.]
+Formation informatique — centre de formation informatique de Kinderhilfe Afghanistan, lycée Ghazi Amanullah Khan (terminée en septembre 2024).
 
 ## Certifications
 
-Aucune certification vérifiée pour le moment.
+Certificat de réussite — Formation informatique. Kinderhilfe Afghanistan (German Aid for Afghan Children), centre de formation informatique du lycée Ghazi Amanullah Khan — septembre 2024. Modules : introduction à l’informatique, Windows, MS Office 2019, CorelDraw et bases du matériel.
 
 ## Langues
 

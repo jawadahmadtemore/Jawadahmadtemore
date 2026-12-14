@@ -231,3 +231,11 @@ dd { margin: 3px 0 0; color: #e6edf7; }
   .nav-links{top:118px}
   .lang-select{max-width:118px;padding:8px 9px}
 }
+
+/* v6 language pills */
+.lang-pills{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.lang-pill{color:var(--muted);text-decoration:none;font-weight:700;font-size:.86rem;padding:6px 11px;border:1px solid var(--border);border-radius:999px;background:rgba(11,18,32,.72);white-space:nowrap}
+.lang-pill:hover{color:var(--text);border-color:rgba(0,229,255,.6)}
+.lang-pill.active{color:#03131a;background:var(--cyan);border-color:var(--cyan)}
+.nav{flex-wrap:wrap;padding-block:10px}
+@media (max-width:720px){.nav-links{top:auto}.lang-pill{font-size:.8rem;padding:5px 9px}}

@@ -407,3 +407,42 @@ T["fa"] = {
  "cv_contact_ph":"[ایمیل عمومی را اضافه کنید] • [پیوند LinkedIn را اضافه کنید] • [مکان را اضافه کنید]",
  "notfound_title":"صفحه یافت نشد","notfound_text":"این صفحه وجود ندارد، اما نمونه‌کار من وجود دارد.","notfound_back":"بازگشت به نمونه‌کار",
 }
+
+# v6: verified certificate (photo provided by owner, 2026-12-14) and
+# placeholder removal. Certificate: Kinderhilfe Afghanistan Computer
+# Training Center, Ghazi Amanullah Khan High School, September 2024.
+_CERT = {
+ "en": ("Certificate of Achievement — Computer Training",
+        "Kinderhilfe Afghanistan (German Aid for Afghan Children), Computer Training Center at Ghazi Amanullah Khan High School — September 2024. Modules: Introduction to Computer, Windows, MS Office 2019, CorelDraw and Basic Hardware.",
+        "Computer Training course — Kinderhilfe Afghanistan Computer Training Center, Ghazi Amanullah Khan High School (completed September 2024).",
+        "Completed and documented projects will be published here with source code and learning outcomes."),
+ "ps": ("د لاسته راوړنې سند — کمپیوټر روزنه",
+        "Kinderhilfe Afghanistan (د افغان ماشومانو لپاره جرمني مرسته)، په غازي امان الله خان لېسه کې د کمپیوټر روزنې مرکز — سپتمبر ۲۰۲۴. ماډلونه: کمپیوټر ته پېژندنه، Windows، MS Office 2019، CorelDraw او بنسټیز هارډویر.",
+        "د کمپیوټر روزنې کورس — د Kinderhilfe Afghanistan د کمپیوټر روزنې مرکز، غازي امان الله خان لېسه (سپتمبر ۲۰۲۴ بشپړ شو).",
+        "بشپړې او مستندې شوې پروژې به دلته د سرچینې کوډ او د زده‌کړې پایلو سره خپرې شي."),
+ "ar": ("شهادة إنجاز — تدريب الحاسوب",
+        "Kinderhilfe Afghanistan (المساعدة الألمانية للأطفال الأفغان)، مركز تدريب الحاسوب في مدرسة غازي أمان الله خان الثانوية — سبتمبر 2024. الوحدات: مقدمة إلى الحاسوب، Windows، MS Office 2019، CorelDraw وأساسيات العتاد.",
+        "دورة تدريب الحاسوب — مركز تدريب الحاسوب التابع لـ Kinderhilfe Afghanistan، مدرسة غازي أمان الله خان الثانوية (اكتملت في سبتمبر 2024).",
+        "ستُنشر المشاريع المكتملة والموثقة هنا مع الكود المصدري ونتائج التعلم."),
+ "de": ("Leistungszertifikat — Computertraining",
+        "Kinderhilfe Afghanistan (German Aid for Afghan Children), Computer Training Center an der Ghazi Amanullah Khan High School — September 2024. Module: Einführung in Computer, Windows, MS Office 2019, CorelDraw und Hardware-Grundlagen.",
+        "Computertraining-Kurs — Computer Training Center der Kinderhilfe Afghanistan, Ghazi Amanullah Khan High School (abgeschlossen September 2024).",
+        "Abgeschlossene und dokumentierte Projekte werden hier mit Quellcode und Lernergebnissen veröffentlicht."),
+ "fr": ("Certificat de réussite — Formation informatique",
+        "Kinderhilfe Afghanistan (German Aid for Afghan Children), centre de formation informatique du lycée Ghazi Amanullah Khan — septembre 2024. Modules : introduction à l’informatique, Windows, MS Office 2019, CorelDraw et bases du matériel.",
+        "Formation informatique — centre de formation informatique de Kinderhilfe Afghanistan, lycée Ghazi Amanullah Khan (terminée en septembre 2024).",
+        "Les projets terminés et documentés seront publiés ici avec le code source et les résultats d’apprentissage."),
+ "fa": ("گواهی دستاورد — آموزش کامپیوتر",
+        "Kinderhilfe Afghanistan (کمک آلمانی برای کودکان افغان)، مرکز آموزش کامپیوتر در لیسه غازی امان‌الله خان — سپتامبر ۲۰۲۴. ماژول‌ها: آشنایی با کامپیوتر، Windows، MS Office 2019، CorelDraw و مبانی سخت‌افزار.",
+        "دوره آموزش کامپیوتر — مرکز آموزش کامپیوتر Kinderhilfe Afghanistan، لیسه غازی امان‌الله خان (تکمیل‌شده در سپتامبر ۲۰۲۴).",
+        "پروژه‌های تکمیل‌شده و مستند در اینجا با کد منبع و نتایج یادگیری منتشر خواهند شد."),
+}
+for _lang, (_title, _text, _edu, _proj) in _CERT.items():
+    T[_lang].update({
+        "cert_empty_title": _title,
+        "cert_empty_text": _text,
+        "cv_certs_none": f"{_title}. {_text}",
+        "cv_education_ph": _edu,
+        "cv_projects_ph": _proj,
+        "cv_contact_ph": "",
+    })

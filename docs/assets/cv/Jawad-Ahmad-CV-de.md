@@ -5,7 +5,6 @@
 - GitHub: https://github.com/jawadahmadtemore
 - Telegram: https://t.me/jawadahmadansar
 - Portfolio: https://jawadahmadtemore.github.io/Jawadahmadtemore/de/
-- [Öffentliche E-Mail hinzufügen] • [LinkedIn-URL hinzufügen] • [Standort hinzufügen]
 
 ## Berufliches Profil
 
@@ -37,15 +36,15 @@ Cybersecurity-Student, der ein Fundament in Linux, Python, Computernetzwerken so
 
 ## Projekte
 
-[Verifizierten Projekttitel, Beschreibung, Technologien, GitHub-Link und Lernergebnisse hinzufügen.]
+Abgeschlossene und dokumentierte Projekte werden hier mit Quellcode und Lernergebnissen veröffentlicht.
 
 ## Bildung
 
-[Institution, Programm und Daten hinzufügen.]
+Computertraining-Kurs — Computer Training Center der Kinderhilfe Afghanistan, Ghazi Amanullah Khan High School (abgeschlossen September 2024).
 
 ## Zertifizierungen
 
-Noch keine verifizierten Zertifizierungen.
+Leistungszertifikat — Computertraining. Kinderhilfe Afghanistan (German Aid for Afghan Children), Computer Training Center an der Ghazi Amanullah Khan High School — September 2024. Module: Einführung in Computer, Windows, MS Office 2019, CorelDraw und Hardware-Grundlagen.
 
 ## Sprachen
 

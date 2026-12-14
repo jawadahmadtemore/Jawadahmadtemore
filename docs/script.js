@@ -91,3 +91,12 @@
     toggle.addEventListener("click", function () { setTimeout(syncLabel, 0); });
   }
 })();
+
+(function () {
+  "use strict";
+  document.querySelectorAll(".lang-pill").forEach(function (pill) {
+    pill.addEventListener("click", function () {
+      try { localStorage.setItem("portfolio-lang", pill.getAttribute("data-lang")); } catch (err) {}
+    });
+  });
+})();

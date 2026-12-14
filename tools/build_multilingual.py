@@ -29,11 +29,11 @@ def hreflangs(path=""):
     return "\n  ".join(lines)
 
 
-def lang_options(current):
+def lang_pills(current, page=""):
     out = []
     for code, info in LANGS.items():
-        selected = " selected" if code == current else ""
-        out.append(f'<option value="{code}"{selected}>{e(info["name"])}</option>')
+        active = ' class="lang-pill active" aria-current="true"' if code == current else ' class="lang-pill"'
+        out.append(f'<a{active} href="../{code}/{page}" hreflang="{code}" lang="{code}" data-lang="{code}">{e(info["name"])}</a>')
     return "".join(out)
 
 
@@ -44,10 +44,7 @@ def header(t, lang):
         <span class="brand-mark" aria-hidden="true">&gt;_</span><span>Jawad Ahmad</span>
       </a>
       <div class="nav-actions">
-        <label class="lang-switcher">
-          <span class="sr-only">{e(t['lang_label'])}</span>
-          <select class="lang-select" aria-label="{e(t['lang_label'])}">{lang_options(lang)}</select>
-        </label>
+        <nav class="lang-pills" aria-label="{e(t['lang_label'])}">{lang_pills(lang)}</nav>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"
           aria-label="{e(t['menu_open'])}" data-open-label="{e(t['menu_open'])}" data-close-label="{e(t['menu_close'])}">
           <span></span><span></span><span></span>
@@ -284,8 +281,7 @@ def resume_page(lang):
 <body>
   <div class="toolbar">
     <a href="./index.html">{e(t['cv_back'])}</a>
-    <label class="lang-switcher"><span class="sr-only">{e(t['lang_label'])}</span>
-      <select class="lang-select" data-page="resume.html" aria-label="{e(t['lang_label'])}">{lang_options(lang)}</select></label>
+    <nav class="lang-pills" aria-label="{e(t['lang_label'])}">{lang_pills(lang, "resume.html")}</nav>
     <button type="button" onclick="window.print()">{e(t['cv_print'])}</button>
   </div>
   <main>
@@ -295,7 +291,6 @@ def resume_page(lang):
       GitHub: <a href="https://github.com/jawadahmadtemore" dir="ltr">github.com/jawadahmadtemore</a><br />
       Telegram: <a href="https://t.me/jawadahmadansar" dir="ltr">t.me/jawadahmadansar</a><br />
       {e(t['portfolio_label'])}: <a href="{BASE}/{lang}/" dir="ltr">jawadahmadtemore.github.io/Jawadahmadtemore/{lang}/</a><br />
-      <span class="placeholder">{e(t['cv_contact_ph'])}</span>
     </p>
     <h2>{e(t['cv_summary_h'])}</h2><p>{e(t['cv_summary'])}</p>
     <h2>{e(t['cv_skills_h'])}</h2>
@@ -304,8 +299,8 @@ def resume_page(lang):
       <div><strong>{e(t['cv_learning_h'])}</strong><ul><li>{e(t['sec_fund'])}</li><li>{e(t['net_fund'])}</li><li>{e(t['ethical_sec'])}</li><li>{e(t['defensive'])}</li></ul></div>
     </div>
     <h2>{e(t['cv_roadmap_h'])}</h2><ol>{stages}</ol>
-    <h2>{e(t['cv_projects_h'])}</h2><p class="placeholder">{e(t['cv_projects_ph'])}</p>
-    <h2>{e(t['cv_education_h'])}</h2><p class="placeholder">{e(t['cv_education_ph'])}</p>
+    <h2>{e(t['cv_projects_h'])}</h2><p>{e(t['cv_projects_ph'])}</p>
+    <h2>{e(t['cv_education_h'])}</h2><p>{e(t['cv_education_ph'])}</p>
     <h2>{e(t['cv_certs_h'])}</h2><p>{e(t['cv_certs_none'])}</p>
     <h2>{e(t['cv_languages_h'])}</h2><ul><li>{e(t['languages'])}</li></ul>
   </main>
@@ -325,7 +320,6 @@ def cv_markdown(lang):
 - GitHub: https://github.com/jawadahmadtemore
 - Telegram: https://t.me/jawadahmadansar
 - {t['portfolio_label']}: {BASE}/{lang}/
-- {t['cv_contact_ph']}
 
 ## {t['cv_summary_h']}
 

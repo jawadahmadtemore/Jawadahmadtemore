@@ -75,6 +75,10 @@ Verified projects will be published with source code, screenshots, and learning 
 
 </div>
 
+## Certifications
+
+- **Certificate of Achievement — Computer Training** — Kinderhilfe Afghanistan (German Aid for Afghan Children), Computer Training Center at Ghazi Amanullah Khan High School, September 2024. Modules: Introduction to Computer, Windows, MS Office 2019, CorelDraw and Basic Hardware.
+
 ## CV
 
 - [View CV](https://jawadahmadtemore.github.io/Jawadahmadtemore/resume.html)
