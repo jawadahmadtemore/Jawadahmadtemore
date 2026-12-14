@@ -44,19 +44,27 @@ My goal is to grow into a skilled cybersecurity specialist who can help protect 
 
 ## Learning Roadmap
 
-1. Linux Fundamentals
-2. Python Programming
-3. Computer Networking
-4. Cybersecurity Fundamentals
-5. Defensive Security
-6. Practical Security Labs
-7. Advanced Cybersecurity Topics
+| Stage | Status |
+| --- | --- |
+| Linux Fundamentals | In Progress |
+| Python Programming | In Progress |
+| Computer Networking | Learning |
+| Cybersecurity Fundamentals | Learning |
+| Defensive Security | Learning |
+| Practical Security Labs | Planned |
+| Advanced Cybersecurity Topics | Planned |
 
 ## Projects
 
 Verified projects will be published with source code, screenshots, and learning outcomes. See the reusable [project template](projects/project-template.md).
 
-> Current project cards on the portfolio website are clearly labelled **Coming Soon** until real work is ready to publish.
+| Planned Project | Focus | Status |
+| --- | --- | --- |
+| Python Security Toolkit | Defensive Python utilities: password-strength checker, file hashing, log-analysis practice | Coming Soon |
+| Linux Security Checklist | Users, permissions, updates, and services review in a personal lab | Coming Soon |
+| Network Scanner — Authorised Lab | Local-network discovery and port-checking practice on authorised networks only | Coming Soon |
+
+> These are planned learning projects, not completed work. They will link to real repositories only when published.
 
 ## GitHub Activity
 
@@ -70,6 +78,7 @@ Verified projects will be published with source code, screenshots, and learning 
 ## CV
 
 - [View CV](https://jawadahmadtemore.github.io/Jawadahmadtemore/resume.html)
+- [Download CV](https://jawadahmadtemore.github.io/Jawadahmadtemore/assets/Jawad-Ahmad-CV.md)
 - [Editable CV source](resume/Jawad-Ahmad-CV.md)
 
 ## Connect

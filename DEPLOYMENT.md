@@ -16,7 +16,7 @@ The portfolio website lives in the `docs/` folder so this repository can serve b
 7. Wait for GitHub to publish, then open:
    https://jawadahmadtemore.github.io/Jawadahmadtemore/
 
-GitHub Pages is not live until these settings are saved and the deployment finishes.
+GitHub Pages was enabled for this repository on 2026-12-14 (main branch, /docs folder) and the site is live at https://jawadahmadtemore.github.io/Jawadahmadtemore/. There is intentionally no root `index.html`: `docs/index.html` is the single website entry point, avoiding duplicated pages.
 
 ## Custom domain later
 

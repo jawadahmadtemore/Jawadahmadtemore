@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="Cyberpunk divider">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#39FF14" stop-opacity="0"/><stop offset=".25" stop-color="#39FF14"/><stop offset=".5" stop-color="#00E5FF"/><stop offset=".75" stop-color="#A855F7"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></linearGradient></defs>
-  <rect x="40" y="11" width="1120" height="2" fill="url(#g)"/>
-  <g transform="translate(600 12) rotate(45)"><rect x="-7" y="-7" width="14" height="14" fill="#080B12" stroke="#00E5FF" stroke-width="2"><animate attributeName="opacity" values="1;.45;1" dur="2.6s" repeatCount="indefinite"/></rect></g>
-  <circle cx="540" cy="12" r="4" fill="#39FF14"/><circle cx="660" cy="12" r="4" fill="#A855F7"/>
-</svg>

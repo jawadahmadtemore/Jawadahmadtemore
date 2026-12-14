@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jawadahmadtemore.github.io/Jawadahmadtemore/sitemap.xml
