@@ -20,3 +20,13 @@
 [dir="rtl"] body{font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu",Tahoma,Arial,sans-serif}
 ul,ol{padding-inline-start:20px}
 
+/* v5.1 mobile RTL overflow fix */
+main{overflow:hidden}
+.contact{overflow-wrap:anywhere}
+.contact a{word-break:break-all;overflow-wrap:anywhere}
+.toolbar a,.toolbar button,.lang-select{max-width:100%}
+@media (max-width:680px){
+  .toolbar{align-items:stretch}
+  .toolbar a,.toolbar button{text-align:center}
+  h1{font-size:2.15rem;overflow-wrap:anywhere}
+}
