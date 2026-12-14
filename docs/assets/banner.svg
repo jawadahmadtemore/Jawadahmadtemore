@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="jawadahmadtemore - Cybersecurity Learner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080B12"/><stop offset=".48" stop-color="#170B31"/><stop offset="1" stop-color="#031722"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#39FF14"/><stop offset=".52" stop-color="#00E5FF"/><stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <radialGradient id="glowG"><stop offset="0" stop-color="#39FF14" stop-opacity=".28"/><stop offset="1" stop-color="#39FF14" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowP"><stop offset="0" stop-color="#A855F7" stop-opacity=".34"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <g stroke="#00E5FF" stroke-opacity=".07" stroke-width="1"><path d="M0 0V340"/><path d="M40 0V340"/><path d="M80 0V340"/><path d="M120 0V340"/><path d="M160 0V340"/><path d="M200 0V340"/><path d="M240 0V340"/><path d="M280 0V340"/><path d="M320 0V340"/><path d="M360 0V340"/><path d="M400 0V340"/><path d="M440 0V340"/><path d="M480 0V340"/><path d="M520 0V340"/><path d="M560 0V340"/><path d="M600 0V340"/><path d="M640 0V340"/><path d="M680 0V340"/><path d="M720 0V340"/><path d="M760 0V340"/><path d="M800 0V340"/><path d="M840 0V340"/><path d="M880 0V340"/><path d="M920 0V340"/><path d="M960 0V340"/><path d="M1000 0V340"/><path d="M1040 0V340"/><path d="M1080 0V340"/><path d="M1120 0V340"/><path d="M1160 0V340"/><path d="M1200 0V340"/><path d="M0 0H1200"/><path d="M0 40H1200"/><path d="M0 80H1200"/><path d="M0 120H1200"/><path d="M0 160H1200"/><path d="M0 200H1200"/><path d="M0 240H1200"/><path d="M0 280H1200"/><path d="M0 320H1200"/></g>
+  <circle cx="150" cy="70" r="230" fill="url(#glowG)"/>
+  <circle cx="1060" cy="280" r="270" fill="url(#glowP)"/>
+  <g fill="none" stroke="#00E5FF" stroke-opacity=".45" stroke-width="2">
+    <path d="M0 272 H150 L205 217 H330"/><path d="M1200 72 H1040 L985 127 H870"/>
+    <path d="M0 96 H105 L155 146"/><path d="M1200 258 H1095 L1045 208"/>
+  </g>
+  <g fill="#39FF14">
+    <circle cx="330" cy="217" r="5"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="870" cy="127" r="5" fill="#A855F7"><animate attributeName="opacity" values=".25;1;.25" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="155" cy="146" r="4" fill="#00E5FF"/><circle cx="1045" cy="208" r="4"/>
+  </g>
+  <g fill="none" stroke="url(#neon)" stroke-width="3" filter="url(#soft)">
+    <path d="M28 58 V28 H58"/><path d="M1142 28 H1172 V58"/><path d="M1172 282 V312 H1142"/><path d="M58 312 H28 V282"/>
+  </g>
+  <g transform="translate(600 72)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text y="0" fill="#00E5FF" font-size="19" letter-spacing="6">&gt;_ CYBERSECURITY LEARNER</text>
+    <text y="82" fill="url(#neon)" font-size="63" font-weight="800" letter-spacing="1" filter="url(#soft)">jawadahmadtemore</text>
+    <text y="128" fill="#F5F5F5" font-size="21" letter-spacing="4">LINUX • PYTHON • TERMUX • GIT &amp; GITHUB</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="2">
+    <circle cx="392" cy="270" r="5" fill="#39FF14"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/></circle>
+    <text x="406" y="275" fill="#39FF14">SYSTEM ONLINE</text>
+    <circle cx="578" cy="270" r="5" fill="#00E5FF"/><text x="592" y="275" fill="#00E5FF">LEARNING MODE</text>
+    <circle cx="772" cy="270" r="5" fill="#A855F7"/><text x="786" y="275" fill="#C084FC">OPEN SOURCE</text>
+  </g>
+  <rect x="-160" y="0" width="120" height="340" fill="#00E5FF" opacity=".05">
+    <animate attributeName="x" values="-160;1240" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="0" y="336" width="1200" height="4" fill="url(#neon)"/>
+</svg>
