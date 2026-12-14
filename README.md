@@ -1,12 +1,13 @@
 <!--
-  Premium Cyberpunk GitHub Profile README
+  Premium Cyberpunk GitHub Profile README v2
   Profile: jawadahmadtemore
+  Custom artwork: assets/banner.svg, assets/divider.svg, assets/footer.svg
   Edit note: Add real contact links in the "Connect With Me" section only when you are ready to share them publicly.
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B12,45:241047,75:A855F7,100:00E5FF&height=230&section=header&text=jawadahmadtemore&fontSize=42&fontColor=39FF14&fontAlignY=36&desc=Cybersecurity%20Learner%20%7C%20Linux%20%E2%80%A2%20Python%20%E2%80%A2%20Termux&descSize=18&descAlignY=56&animation=fadeIn&stroke=39FF14&strokeWidth=1" width="100%" alt="Cyberpunk banner for jawadahmadtemore, Cybersecurity Learner" />
+<img src="./assets/banner.svg" width="100%" alt="Cyberpunk banner for jawadahmadtemore, Cybersecurity Learner — Linux, Python, Termux, Git and GitHub" />
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=720&height=55&lines=Cybersecurity+Learner;Exploring+Linux+%26+Python;Learning+Ethical+Cybersecurity;Building+My+Technical+Skills" alt="Typing animation: Cybersecurity Learner, Exploring Linux and Python, Learning Ethical Cybersecurity, Building My Technical Skills" />
 
@@ -16,7 +17,23 @@
 <img src="https://img.shields.io/badge/Open_Source-Enthusiast-080B12?style=for-the-badge&logo=opensourceinitiative&logoColor=00E5FF" alt="Open Source Enthusiast badge" />
 <img src="https://img.shields.io/badge/Learning-Every_Day-080B12?style=for-the-badge&logo=github&logoColor=A855F7" alt="Learning Every Day badge" />
 
+<br /><br />
+
+<a href="#about"><img src="https://img.shields.io/badge/About-080B12?style=flat-square&logoColor=39FF14" alt="Go to About section" /></a>
+<a href="#skills"><img src="https://img.shields.io/badge/Skills-080B12?style=flat-square&logoColor=00E5FF" alt="Go to Skills section" /></a>
+<a href="#interests"><img src="https://img.shields.io/badge/Interests-080B12?style=flat-square&logoColor=A855F7" alt="Go to Cybersecurity Interests section" /></a>
+<a href="#statistics"><img src="https://img.shields.io/badge/Statistics-080B12?style=flat-square&logoColor=39FF14" alt="Go to GitHub Statistics section" /></a>
+<a href="#roadmap"><img src="https://img.shields.io/badge/Roadmap-080B12?style=flat-square&logoColor=00E5FF" alt="Go to Learning Roadmap section" /></a>
+<a href="#connect"><img src="https://img.shields.io/badge/Connect-080B12?style=flat-square&logoColor=A855F7" alt="Go to Connect section" /></a>
+
+<br /><br />
+
+<img src="https://komarev.com/ghpvc/?username=jawadahmadtemore&label=Profile%20Views&color=00E5FF&style=for-the-badge" alt="Profile views counter" />
+<img src="https://img.shields.io/github/followers/jawadahmadtemore?label=Followers&style=for-the-badge&color=080B12&labelColor=080B12&logo=github&logoColor=39FF14" alt="GitHub followers" />
+
 </div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ```text
 ┌─[ jawadahmadtemore@github ]─[ ~/profile ]
@@ -28,7 +45,9 @@
      Linux • Python • Termux • Git & GitHub • Ethical Cybersecurity
 ```
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a id="about"></a>
 
 ## 🛡️ About Me | زما په اړه
 
@@ -48,7 +67,17 @@ Hi! I'm **jawadahmadtemore**, a cybersecurity learner and technology enthusiast 
 زه هره ورځ د سایبر امنیت، Linux، Python او Termux په اړه نوي مهارتونه زده کوم او خپله پوهه په عملي ډول پیاوړې کوم.
 </p>
 
----
+| At a Glance | په لنډ ډول |
+| --- | --- |
+| 🎯 **Focus** — Ethical cybersecurity learning | د اخلاقي سایبر امنیت زده‌کړه |
+| 🐧 **Environment** — Linux & Termux command line | د Linux او Termux کمانډ لاین |
+| 🐍 **Building With** — Python, Git & GitHub | Python، Git او GitHub |
+| 🌱 **Learning Style** — Consistent, practical, step by step | دوامداره، عملي او ګام په ګام |
+| 🌐 **Profile Languages** — English • Pashto | انګلیسي • پښتو |
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a id="skills"></a>
 
 ## ⚡ Skills & Technologies | مهارتونه او ټکنالوژۍ
 
@@ -66,7 +95,17 @@ Hi! I'm **jawadahmadtemore**, a cybersecurity learner and technology enthusiast 
 
 </div>
 
----
+| Technology | How I Use It in My Learning |
+| --- | --- |
+| 🐍 **Python** | Programming practice, scripting, and automation learning |
+| 🐧 **Linux** | Exploring the operating system and command-line environment |
+| 📱 **Termux** | Practicing Linux tools and development from Android |
+| 🔀 **Git** | Tracking changes and learning version-control workflow |
+| 🐙 **GitHub** | Publishing projects and learning open-source collaboration |
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a id="interests"></a>
 
 ## 🎯 Cybersecurity Interests | د سایبر امنیت لېوالتیاوې
 
@@ -81,7 +120,9 @@ Hi! I'm **jawadahmadtemore**, a cybersecurity learner and technology enthusiast 
 | 🛡️ Digital Security Awareness | د ډیجیټل امنیت پوهاوی |
 | 🌐 Open Source Technologies | خلاصې سرچینې ټکنالوژۍ |
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a id="statistics"></a>
 
 ## 📊 GitHub Statistics | د GitHub احصائیه
 
@@ -94,13 +135,19 @@ Hi! I'm **jawadahmadtemore**, a cybersecurity learner and technology enthusiast 
 
 <img src="https://streak-stats.demolab.com/?user=jawadahmadtemore&theme=dark&hide_border=false&background=080B12&border=A855F7&stroke=00E5FF&ring=39FF14&fire=00E5FF&currStreakNum=F5F5F5&currStreakLabel=39FF14&sideNums=F5F5F5&sideLabels=00E5FF&dates=F5F5F5" width="700" alt="GitHub contribution streak for jawadahmadtemore" />
 
+<br /><br />
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jawadahmadtemore&custom_title=Contribution%20Activity&bg_color=080B12&color=F5F5F5&title_color=39FF14&line=00E5FF&point=A855F7&area=true&area_color=241047&border_color=A855F7&hide_border=false" width="100%" alt="GitHub contribution activity graph for jawadahmadtemore" />
+
 </div>
 
 <p align="center">
   <sub>Statistics are generated from public GitHub activity and may take time to update.</sub>
 </p>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a id="roadmap"></a>
 
 ## 🚀 Current Goals | اوسنۍ موخې
 
@@ -115,7 +162,24 @@ Hi! I'm **jawadahmadtemore**, a cybersecurity learner and technology enthusiast 
 زما اوسنۍ موخې د Python او Linux مهارتونو پیاوړي کول، د سایبر امنیت بنسټونه زده کول، په Termux کې تمرین کول، او تعلیمي او عملي پروژې جوړول دي.
 </p>
 
----
+### 🗺️ Learning Roadmap | د زده‌کړې لار
+
+| Stage | Focus |
+| --- | --- |
+| 🟢 **Now** | Cybersecurity fundamentals • Python practice • Linux & Termux command line |
+| 🔵 **Next** | Linux administration • stronger Git/GitHub workflow • Python automation |
+| 🟣 **Goal** | Educational and practical projects • continuous, ethical cybersecurity growth |
+
+### 💡 Learning Principles | د زده‌کړې اصول
+
+- 🔐 **Ethical first** — learn security responsibly and defensively
+- 🛠️ **Practice over theory** — build, test, and understand by doing
+- 🌐 **Open source mindset** — learn from the community and share knowledge
+- 📈 **Consistency** — small progress every day
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a id="connect"></a>
 
 ## 🌐 Connect With Me | له ما سره اړیکه
 
@@ -147,6 +211,6 @@ Hi! I'm **jawadahmadtemore**, a cybersecurity learner and technology enthusiast 
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,45:A855F7,75:241047,100:080B12&height=120&section=footer&text=Keep%20Learning%20%E2%80%A2%20Keep%20Building&fontSize=24&fontColor=F5F5F5&fontAlignY=68&animation=fadeIn" width="100%" alt="Cyberpunk footer: Keep Learning, Keep Building" />
+<img src="./assets/footer.svg" width="100%" alt="Cyberpunk footer: Keep Learning, Keep Building" />
 
 </div>
